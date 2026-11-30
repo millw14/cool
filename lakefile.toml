@@ -1,0 +1,13 @@
+name = "lean-solana-starter"
+version = "0.1.0"
+defaultTargets = ["Starter"]
+
+# toly's Lean 4 -> Solana sBPF compiler + SDK.
+# Pinned to an exact commit: upstream changes many times a day.
+[[require]]
+name = "lean-svm"
+git = "https://github.com/aeyakovenko/lean-svm"
+rev = "0b534f9df7dbb53c39579a1c89f827b26ae20e42"
+
+[[lean_lib]]
+name = "Starter"

@@ -1,0 +1,4 @@
+/.lake/
+/build/
+/svm-test/target/
+.DS_Store
