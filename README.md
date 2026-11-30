@@ -182,5 +182,5 @@ independently reproduced in Blueshift's own Mollusk harness and proven in
 
 The write-up, the reproductions and the fix (add `close.rs`'s creation-slot check to
 `withdraw.rs`) are in [`VectorModel/FINDING-withdraw-fresh-vector.md`](VectorModel/FINDING-withdraw-fresh-vector.md)
-and [`VectorModel/repro/`](VectorModel/repro/). **This should go to Blueshift privately, and this
-repository should stay private until they have fixed it. It has not been reported to them yet.**
+and [`VectorModel/repro/`](VectorModel/repro/). **Vector is not deployed, so no funds are at risk,
+and the fix can go in before it is.**
