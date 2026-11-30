@@ -2,3 +2,11 @@
 /build/
 /svm-test/target/
 .DS_Store
+
+# Keys and local tool files that must never be committed
+.env
+*-keypair.json
+id.json
+/test-ledger/
+/.claude/settings.local.json
+/.claude/worktrees/

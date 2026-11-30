@@ -1,6 +1,6 @@
 name = "lean-solana-starter"
 version = "0.1.0"
-defaultTargets = ["Starter"]
+defaultTargets = ["Starter", "VectorModel"]
 
 # toly's Lean 4 -> Solana sBPF compiler + SDK.
 # Pinned to an exact commit: upstream changes many times a day.
@@ -11,3 +11,13 @@ rev = "0b534f9df7dbb53c39579a1c89f827b26ae20e42"
 
 [[lean_lib]]
 name = "Starter"
+
+# A Lean model of Blueshift's Vector program, with proofs.
+[[lean_lib]]
+name = "VectorModel"
+
+# Rebuilds Blueshift's test vectors (VectorModel/fixtures/vectors.json) with the model's
+# own definitions. Run from the repository root: lake exe vector-fixtures [path]
+[[lean_exe]]
+name = "vector-fixtures"
+root = "VectorFixtures"
